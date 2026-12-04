@@ -2,7 +2,8 @@
    Interactions
    1. sticky header + active section nav
    2. reveal on scroll
-   3. 3D objects: idle float + pointer repulsion with spring
+   3. copy the QQ number from the play panel
+   4. 3D objects: idle float + pointer repulsion with spring
    ============================================================ */
 
 (() => {
@@ -81,6 +82,73 @@
   } else {
     revealItems.forEach((el) => el.classList.add("is-in"));
   }
+
+  /* ---------- copy QQ ---------- */
+
+  const copyButtons = Array.from(document.querySelectorAll("[data-copy]"));
+
+  const copyText = async (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (error) {
+        /* fall back to the selection method below */
+      }
+    }
+
+    const field = document.createElement("textarea");
+    field.value = text;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.top = "-1000px";
+    field.style.opacity = "0";
+    document.body.appendChild(field);
+    field.select();
+
+    let copied = false;
+    try {
+      copied = document.execCommand("copy");
+    } catch (error) {
+      copied = false;
+    }
+    field.remove();
+    return copied;
+  };
+
+  copyButtons.forEach((button) => {
+    const label = button.querySelector("span") || button;
+    const original = label.textContent;
+    let resetTimer;
+
+    button.addEventListener("click", async () => {
+      const copied = await copyText(button.dataset.copy || "");
+
+      if (copied) {
+        label.textContent = "COPIED ✓";
+        button.classList.add("is-copied");
+        button.setAttribute("title", "QQ number copied");
+      } else {
+        const number = document.querySelector(".play-contact-number");
+        if (number) {
+          const range = document.createRange();
+          range.selectNodeContents(number);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        label.textContent = "PRESS CTRL+C";
+        button.setAttribute("title", "The number is selected — press Ctrl+C");
+      }
+
+      window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        label.textContent = original;
+        button.classList.remove("is-copied");
+        button.removeAttribute("title");
+      }, 2200);
+    });
+  });
 
   /* ---------- floating 3D objects ---------- */
 

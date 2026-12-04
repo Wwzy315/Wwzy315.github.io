@@ -2,13 +2,13 @@ WELT WANG — PERSONAL WEBSITE (v2, one page)
 ===========================================
 
 Everything now lives on a single, vertically scrolling page.
-Sections: HOME (hero) → ABOUT → PROJECTS → CONTACT.
+Sections: HOME (hero) → ABOUT → PROJECTS → PLAY (how can i help you) → CONTACT.
 
 FILES
 -----
 index.html          The whole site
 styles.css          Layout, type, 3D object styling, responsive rules
-script.js           Pointer repulsion, idle float, active nav, reveal-on-scroll
+script.js           Pointer repulsion, idle float, active nav, reveal-on-scroll, COPY QQ button
 assets/icons/*-3d.svg   Five 3D gaming/tech objects (controller, chip, VR, monitor, handheld)
 assets/fonts/       Audiowide + Inter, bundled locally
 assets/favicon.svg  Small W favicon
@@ -23,9 +23,19 @@ NAVIGATION
 HOME       returns to the very top of the page
 ABOUT      #about
 PROJECTS   #projects
+PLAY       #play  (the "how can i help you" section)
 CONTACT    #contact
 
 The sticky header highlights the section you are reading.
+
+PLAY / HOW CAN I HELP YOU
+-------------------------
+A section before Contact for people who want to get in touch or play together.
+It lists VALORANT, PUBG and APEX LEGENDS; each INVITE link opens a QQ chat with
+the number 3852961625. The COPY button copies that QQ number to the clipboard
+(with a manual-selection fallback). The section also links to the Contact block.
+Edit the game list in index.html (the .game-list) if you want to add or remove
+games, and update the QQ number in the INVITE links and the COPY button.
 
 3D OBJECTS + MOUSE INTERACTION
 ------------------------------
