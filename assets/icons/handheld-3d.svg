@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 350" width="280" height="350" fill="none">
+  <defs>
+    <linearGradient id="face" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#eef7ff"/>
+      <stop offset="1" stop-color="#bed4e7"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx=".3" cy=".1" r=".8">
+      <stop stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".45" stop-color="#0a1524" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a1524" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b6a6ff"/><stop offset=".55" stop-color="#8b73f5"/><stop offset="1" stop-color="#5b41cf"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8ff0ff"/><stop offset="1" stop-color="#25b8f5"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff9dcd"/><stop offset="1" stop-color="#f43f92"/>
+    </linearGradient>
+    <path id="body" d="M92 44 H188 C212 44 228 60 228 84 V252 C228 276 212 292 188 292 H92 C68 292 52 276 52 252 V84 C52 60 68 44 92 44 Z"/>
+    <clipPath id="clip"><use href="#body"/></clipPath>
+  </defs>
+
+  <!-- thick extruded side -->
+  <use href="#body" x="18" y="22" fill="#050a12"/>
+  <use href="#body" x="14" y="17" fill="#091422"/>
+  <use href="#body" x="10" y="12" fill="#0d1b2c"/>
+  <use href="#body" x="6" y="7" fill="#15283d" stroke="#2d4a66" stroke-width="1"/>
+
+  <!-- top face -->
+  <use href="#body" fill="url(#face)" stroke="#0a1524" stroke-width="1.4"/>
+
+  <g clip-path="url(#clip)">
+    <rect width="280" height="350" fill="url(#gloss)"/>
+    <rect y="160" width="280" height="190" fill="url(#shade)"/>
+    <ellipse cx="130" cy="62" rx="70" ry="10" fill="#ffffff" opacity=".6"/>
+  </g>
+
+  <!-- screen -->
+  <rect x="72" y="68" width="136" height="112" rx="8" fill="#08131f" stroke="#0a1524" stroke-width="2"/>
+  <rect x="76" y="72" width="128" height="104" rx="5" fill="url(#screen)"/>
+  <rect x="84" y="82" width="58" height="7" rx="3.5" fill="#ffffff" opacity=".9"/>
+  <rect x="84" y="96" width="34" height="5" rx="2.5" fill="#bff2ff" opacity=".8"/>
+  <path d="M76 72 H204 V98 L76 138 Z" fill="#ffffff" opacity=".12"/>
+
+  <!-- d-pad -->
+  <g transform="translate(97 228)">
+    <path d="M-8 -28 H8 V-8 H28 V8 H8 V28 H-8 V8 H-28 V-8 H-8 Z" fill="#0a1524"/>
+    <path d="M-5 -24 H5 V-5 H24 V5 H5 V24 H-5 V5 H-24 V-5 H-5 Z" fill="#14283d" transform="translate(-1 -1.5)"/>
+  </g>
+
+  <!-- buttons -->
+  <circle cx="180" cy="214" r="15" fill="#0a1524"/>
+  <circle cx="180" cy="214" r="11" fill="url(#pink)"/>
+  <circle cx="177" cy="211" r="3.5" fill="#ffffff" opacity=".85"/>
+  <circle cx="204" cy="240" r="13" fill="#0a1524"/>
+  <circle cx="204" cy="240" r="9" fill="url(#cyan)"/>
+  <circle cx="201" cy="237" r="3" fill="#ffffff" opacity=".85"/>
+
+  <!-- speaker -->
+  <g fill="#0a1524" opacity=".45">
+    <circle cx="120" cy="270" r="2.5"/><circle cx="132" cy="270" r="2.5"/><circle cx="144" cy="270" r="2.5"/>
+    <circle cx="156" cy="270" r="2.5"/><circle cx="168" cy="270" r="2.5"/>
+  </g>
+  <path d="M96 62 H184" stroke="#ffffff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+</svg>

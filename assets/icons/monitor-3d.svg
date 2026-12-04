@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" width="360" height="330" fill="none">
+  <defs>
+    <linearGradient id="face" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#eef7ff"/>
+      <stop offset="1" stop-color="#bed4e7"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx=".3" cy=".1" r=".8">
+      <stop stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d2237"/><stop offset="1" stop-color="#06101d"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="body" d="M62 48 H298 C322 48 338 64 338 88 V188 C338 212 322 228 298 228 H62 C38 228 22 212 22 188 V88 C22 64 38 48 62 48 Z"/>
+    <path id="stand" d="M166 228 H194 V272 H166 Z"/>
+    <path id="base" d="M112 272 H248 C258 272 264 278 264 286 C264 294 258 300 248 300 H112 C102 300 96 294 96 286 C96 278 102 272 112 272 Z"/>
+    <clipPath id="clip"><use href="#body"/></clipPath>
+    <clipPath id="screenClip"><rect x="44" y="70" width="272" height="134" rx="12"/></clipPath>
+  </defs>
+
+  <!-- stand extrusion -->
+  <use href="#stand" x="14" y="17" fill="#050a12"/>
+  <use href="#stand" x="10" y="12" fill="#0d1b2c"/>
+  <use href="#base" x="14" y="17" fill="#050a12"/>
+  <use href="#base" x="10" y="12" fill="#0d1b2c"/>
+
+  <!-- screen extrusion -->
+  <use href="#body" x="18" y="22" fill="#050a12"/>
+  <use href="#body" x="14" y="17" fill="#091422"/>
+  <use href="#body" x="10" y="12" fill="#0d1b2c"/>
+  <use href="#body" x="6" y="7" fill="#15283d" stroke="#2d4a66" stroke-width="1"/>
+
+  <!-- stand face -->
+  <use href="#stand" fill="url(#face)" stroke="#0a1524" stroke-width="1.2"/>
+  <use href="#base" fill="url(#face)" stroke="#0a1524" stroke-width="1.2"/>
+  <path d="M120 286 H240" stroke="#ffffff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- top face -->
+  <use href="#body" fill="url(#face)" stroke="#0a1524" stroke-width="1.4"/>
+
+  <g clip-path="url(#clip)">
+    <rect width="360" height="330" fill="url(#gloss)"/>
+    <ellipse cx="150" cy="62" rx="110" ry="14" fill="#ffffff" opacity=".55"/>
+  </g>
+
+  <!-- screen -->
+  <rect x="44" y="70" width="272" height="134" rx="12" fill="url(#screen)" stroke="#0a1524" stroke-width="2"/>
+  <g clip-path="url(#screenClip)">
+    <rect x="44" y="70" width="272" height="134" fill="#0a1a2a"/>
+    <rect x="64" y="88" width="188" height="12" rx="6" fill="#a78bff"/>
+    <rect x="64" y="112" width="120" height="9" rx="4.5" fill="#47d1ff"/>
+    <rect x="64" y="132" width="150" height="9" rx="4.5" fill="#e6f7ff"/>
+    <rect x="64" y="152" width="104" height="9" rx="4.5" fill="#ff5fa8"/>
+    <rect x="44" y="70" width="272" height="134" fill="url(#shine)"/>
+    <rect x="238" y="112" width="58" height="58" rx="10" fill="none" stroke="#4bd8ff" stroke-opacity=".35" stroke-width="2"/>
+    <circle cx="267" cy="141" r="16" fill="#47d1ff" opacity=".18"/>
+    <circle cx="267" cy="141" r="8" fill="#47d1ff" opacity=".8"/>
+  </g>
+  <circle cx="180" cy="60" r="2.5" fill="#5fe4ff"/>
+</svg>

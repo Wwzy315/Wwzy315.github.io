@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300" fill="none">
+  <defs>
+    <linearGradient id="face" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#eef7ff"/>
+      <stop offset="1" stop-color="#c2d8ea"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx=".32" cy=".18" r=".75">
+      <stop stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".35" stop-color="#0a1524" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a1524" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8ff0ff"/><stop offset="1" stop-color="#25b8f5"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff9dcd"/><stop offset="1" stop-color="#f43f92"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c0b2ff"/><stop offset="1" stop-color="#7a63f2"/>
+    </linearGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5a7793"/><stop offset="1" stop-color="#16283c"/>
+    </linearGradient>
+    <path id="body" d="M96 70 H284 C328 70 348 98 342 136 L330 196 C324 228 296 238 274 212 L246 180 H134 L106 212 C84 238 56 228 50 196 L38 136 C32 98 52 70 96 70 Z"/>
+    <clipPath id="clip"><use href="#body"/></clipPath>
+  </defs>
+
+  <!-- thick extruded side -->
+  <use href="#body" x="18" y="22" fill="#050a12"/>
+  <use href="#body" x="14" y="17" fill="#091422"/>
+  <use href="#body" x="10" y="12" fill="#0d1b2c"/>
+  <use href="#body" x="6" y="7" fill="#15283d" stroke="#2d4a66" stroke-width="1"/>
+
+  <!-- top face -->
+  <use href="#body" fill="url(#face)" stroke="#0a1524" stroke-width="1.4"/>
+
+  <g clip-path="url(#clip)">
+    <rect width="380" height="300" fill="url(#gloss)"/>
+    <rect y="120" width="380" height="180" fill="url(#shade)"/>
+    <ellipse cx="150" cy="82" rx="120" ry="22" fill="#ffffff" opacity=".55"/>
+  </g>
+
+  <!-- d-pad -->
+  <g transform="translate(118 150)">
+    <path d="M-10 -38 H10 V-10 H38 V10 H10 V38 H-10 V10 H-38 V-10 H-10 Z" fill="#0a1524"/>
+    <path d="M-7 -33 H7 V-7 H33 V7 H7 V33 H-7 V7 H-33 V-7 H-7 Z" fill="#14283d" transform="translate(-1.5 -2)"/>
+    <path d="M-4 -29 H4 V-4 H29 V4 H4 V29 H-4 V4 H-29 V-4 H-4 Z" fill="#0c1a2b" transform="translate(-.5 -1)"/>
+  </g>
+
+  <!-- buttons -->
+  <g>
+    <circle cx="258" cy="116" r="18" fill="#0a1524"/>
+    <circle cx="258" cy="116" r="13" fill="url(#cyan)"/>
+    <circle cx="254" cy="112" r="4" fill="#ffffff" opacity=".85"/>
+
+    <circle cx="292" cy="150" r="19" fill="#0a1524"/>
+    <circle cx="292" cy="150" r="14" fill="url(#pink)"/>
+    <circle cx="287" cy="145" r="4.5" fill="#ffffff" opacity=".85"/>
+
+    <circle cx="258" cy="184" r="18" fill="#0a1524"/>
+    <circle cx="258" cy="184" r="13" fill="url(#violet)"/>
+    <circle cx="254" cy="180" r="4" fill="#ffffff" opacity=".85"/>
+
+    <circle cx="224" cy="150" r="16" fill="#0a1524"/>
+    <circle cx="224" cy="150" r="11" fill="#bfe8ff"/>
+    <circle cx="221" cy="147" r="3.5" fill="#ffffff" opacity=".9"/>
+  </g>
+
+  <!-- thumbstick -->
+  <g>
+    <circle cx="180" cy="120" r="27" fill="#0a1524"/>
+    <circle cx="180" cy="118" r="21" fill="url(#stick)"/>
+    <ellipse cx="173" cy="110" rx="9" ry="5" fill="#ffffff" opacity=".3"/>
+  </g>
+
+  <!-- status led + edge light -->
+  <circle cx="190" cy="90" r="3.5" fill="#5fe4ff"/>
+  <circle cx="190" cy="90" r="8" fill="#5fe4ff" opacity=".22"/>
+  <path d="M118 81 H252" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+</svg>

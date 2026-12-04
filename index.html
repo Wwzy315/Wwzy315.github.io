@@ -1,33 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Welt Wang — personal portfolio">
-  <title>Welt Wang | Portfolio</title><link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1f">
+  <title>Welt Wang — Player, Creator, Dreamer</title>
+  <meta name="description" content="Welt Wang — Grade 9 student in Beijing. Games, ideas and small digital worlds. About, projects and contact.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <main class="site-shell">
-    <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Welt Wang home">WELT<span>®</span></a>
-      <nav aria-label="Main navigation"><a class="active" href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="about.html#contact">CONTACT</a></nav>
-    </header>
-    <section class="hero" aria-labelledby="hero-title">
+<body id="top">
+
+  <header class="site-header">
+    <a class="brand" href="#top">Welt Wang</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#top" aria-current="location">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="home" aria-label="Introduction">
       <div class="hero-copy">
-        <p class="eyebrow">PLAYER <i>•</i> CREATOR <i>•</i> DREAMER</p>
-        <h1 id="hero-title"><span class="depth d3">Welt</span><span class="depth d2">Welt</span><span class="depth d1">Welt</span><span class="front">Welt</span><span class="surname"><span class="depth d3">Wang</span><span class="depth d2">Wang</span><span class="depth d1">Wang</span><span class="front">Wang</span></span></h1>
-        <p class="hero-note">A LITTLE WORLD OF GAMES, IDEAS<br>AND DIGITAL EXPLORATION.</p>
-        <a class="outline-link" href="about.html">DISCOVER MORE <span>↗</span></a>
+        <p class="eyebrow">PLAYER <span class="sep">·</span> CREATOR <span class="sep">·</span> DREAMER</p>
+        <h1 class="display hero-title">
+          <span>Welt</span>
+          <span class="line-2">Wang</span>
+        </h1>
+        <p class="hero-note">A little world of games, ideas and digital exploration — built one experiment at a time.</p>
+        <a class="cta" href="#about">EXPLORE <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="visual-field" aria-label="Gaming and technology objects">
-        <span class="visual-tag">DIGITAL PLAYGROUND / 001</span>
-        <div class="visual controller tilt-left"><svg viewBox="0 0 220 150" role="img" aria-label="Game controller"><defs><linearGradient id="cg" x2="1" y2="1"><stop stop-color="#6bdcff"/><stop offset="1" stop-color="#6f62ff"/></linearGradient></defs><path d="M48 42 Q25 42 18 75 L8 116 Q5 137 27 137 Q44 137 61 111 L159 111 Q176 137 193 137 Q215 137 212 116 L202 75 Q195 42 172 42Z" fill="#142b4b" stroke="url(#cg)" stroke-width="5"/><path d="M55 76h38M74 57v38" stroke="#b8eaff" stroke-width="8" stroke-linecap="round"/><circle cx="157" cy="68" r="8" fill="#54dfff"/><circle cx="177" cy="87" r="8" fill="#a18bff"/><circle cx="137" cy="89" r="8" fill="#ff68b3"/><circle cx="158" cy="108" r="8" fill="#54dfff"/><path d="M94 50h32" stroke="#d7f6ff" stroke-width="4" stroke-linecap="round"/></svg></div>
-        <div class="visual chip tilt-right"><span class="chip-core">AI</span><i></i><b>NEURAL<br>ENGINE</b></div>
-        <div class="visual vr tilt-right2"><div class="vr-band"></div><div class="vr-glass"><i></i><i></i></div><b>XR / 01</b></div>
-        <div class="visual monitor tilt-left2"><div class="screen"><i></i><i></i><i></i><span>0101<br>1010<br>0110</span></div><div class="stand"></div></div>
-        <div class="visual handheld tilt-right3"><div class="hand-screen"><span>W</span><small>PLAY MODE</small></div><i class="pad-cross"></i><i class="pad-dot"></i></div>
-        <span class="crosshair"></span><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span>
+
+      <div class="hero-stage" aria-hidden="true">
+        <div class="obj obj-controller">
+          <img src="assets/icons/controller-3d.svg" width="380" height="300" alt="" draggable="false">
+        </div>
+        <div class="obj obj-chip">
+          <img src="assets/icons/chip-3d.svg" width="320" height="320" alt="" draggable="false">
+        </div>
+        <div class="obj obj-vr">
+          <img src="assets/icons/vr-3d.svg" width="360" height="280" alt="" draggable="false">
+        </div>
+        <div class="obj obj-monitor">
+          <img src="assets/icons/monitor-3d.svg" width="360" height="330" alt="" draggable="false">
+        </div>
+        <div class="obj obj-handheld">
+          <img src="assets/icons/handheld-3d.svg" width="280" height="350" alt="" draggable="false">
+        </div>
+      </div>
+
+      <div class="hero-meta" aria-hidden="true">
+        <span>01 / 04</span>
+        <span class="scroll-line">SCROLL TO EXPLORE</span>
       </div>
     </section>
-    <footer class="site-footer"><span>© 2026 WELT WANG</span><span>BUILT WITH CURIOSITY <b>✳</b></span></footer>
+
+    <!-- ======================= ABOUT ======================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-label"><span class="num">01</span><span>ABOUT</span><span class="rule"></span></div>
+
+      <div class="about-inner">
+        <div class="about-copy reveal">
+          <h2 class="display about-title" id="about-title">about</h2>
+          <p class="bio">Hi, I'm Welt, a Grade 9 student at Moonshot Academy in Beijing. I love gaming, reading novels, and exploring delicious food. I'm curious, creative, and always ready for new adventures!</p>
+          <div class="about-meta">
+            <span>BASED IN BEIJING</span>
+            <span>MOONSHOT ACADEMY</span>
+            <span>ALWAYS EXPLORING</span>
+          </div>
+        </div>
+
+        <div class="about-visuals" aria-hidden="true">
+          <div class="obj obj-chip">
+            <img src="assets/icons/chip-3d.svg" width="320" height="320" alt="" draggable="false">
+          </div>
+          <div class="obj obj-handheld">
+            <img src="assets/icons/handheld-3d.svg" width="280" height="350" alt="" draggable="false">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= PROJECTS ======================= -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-label"><span class="num">02</span><span>PROJECTS</span><span class="rule"></span></div>
+
+      <div class="projects-inner">
+        <h2 class="display projects-title reveal" id="projects-title">projects</h2>
+
+        <div class="project-box reveal" style="--d:.12s">
+          <div class="box-top">
+            <span>PROJECTS / 2026</span>
+            <span class="box-rule" aria-hidden="true"></span>
+            <span>COMING SOON</span>
+          </div>
+          <p>This space is reserved for future work. <em>New projects will be added here soon.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CONTACT ======================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-label"><span class="num">03</span><span>CONTACT</span><span class="rule"></span></div>
+
+      <div class="contact-mark" aria-hidden="true">Welt Wang</div>
+
+      <div class="contact-inner">
+        <h2 class="contact-kicker reveal" id="contact-title">LET'S MAKE SOMETHING INTERESTING.</h2>
+
+        <div class="contact-lines reveal" style="--d:.08s">
+          <p class="contact-line">
+            <span class="contact-item"><span class="k">QQ：</span><span class="v">3852961625</span></span>
+          </p>
+          <p class="contact-line">
+            <span class="contact-item"><span class="k">抖音：</span><span class="v">@补知道叫什么</span></span>
+            <span class="contact-item"><span class="k">bilibili：</span><span class="v">@补知道叫什么</span></span>
+          </p>
+        </div>
+      </div>
+
+      <footer class="contact-footer">
+        <span>© 2026 WELT WANG</span>
+        <span>BEIJING, CN</span>
+        <a href="#top">BACK TO TOP ↑</a>
+      </footer>
+    </section>
+
   </main>
-</body></html>
+</body>
+</html>
