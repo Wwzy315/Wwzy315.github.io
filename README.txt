@@ -68,3 +68,10 @@ RESPONSIVE
 ----------
 Three layouts: desktop (> 980px), tablet (640–980px) and phone (< 640px).
 The About object cluster is hidden on tablets/phones to keep reading comfortable.
+
+
+CACHE BUSTING
+-------------
+The styles.css and script.js links in index.html end with ?v=20261204.
+When you change either file, bump that number (for example ?v=20261205) so
+browsers do not keep using the previous cached copy.
