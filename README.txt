@@ -7,8 +7,9 @@ Sections: HOME (hero) → ABOUT → PROJECTS → PLAY (how can i help you) → C
 FILES
 -----
 index.html          The whole site
-styles.css          Layout, type, 3D object styling, responsive rules
+styles.css          Layout, type, 3D object styling, game window styles, responsive rules
 script.js           Pointer repulsion, idle float, active nav, reveal-on-scroll, COPY QQ button
+game.js             The ARCADE mini game (canvas, enemies, scoring, game over)
 assets/icons/*-3d.svg   Five 3D gaming/tech objects (controller, chip, VR, monitor, handheld)
 assets/fonts/       Audiowide + Inter, bundled locally
 assets/favicon.svg  Small W favicon
@@ -36,6 +37,28 @@ the number 3852961625. The COPY button copies that QQ number to the clipboard
 (with a manual-selection fallback). The section also links to the Contact block.
 Edit the game list in index.html (the .game-list) if you want to add or remove
 games, and update the QQ number in the INVITE links and the COPY button.
+
+ARCADE / 01
+-----------
+At the bottom of the PLAY section there is a pixel-art mini game entry. Clicking
+START GAME opens a portrait arcade window on the same page (no separate page).
+
+Controls and rules:
+- Move the mouse over the window, or drag a finger on touch: the ship follows
+  the pointer on the x axis only. It fires automatically.
+- Stars scroll downward to show forward flight; the ship stays near the bottom.
+- Enemies spawn at random x positions and fly down. Each hit scores 1 point;
+  hitting an enemy or its bullet ends the run.
+- Before 15 points enemies do not shoot. At 15 points the HUD changes to
+  "ENEMY FIRE ONLINE" and enemies start firing.
+- As the score grows, enemies fall faster, spawn more often and sometimes
+  arrive in pairs (after 35 points).
+- On game over, PLAY AGAIN resets the score and starts a new run; BACK closes
+  the arcade and returns to the page.
+- Close with the X, clicking outside the window, or Esc.
+
+All game code is in game.js; the window markup is at the end of index.html
+(#game-modal) and its styling is under "arcade modal" in styles.css.
 
 3D OBJECTS + MOUSE INTERACTION
 ------------------------------
@@ -72,6 +95,7 @@ The About object cluster is hidden on tablets/phones to keep reading comfortable
 
 CACHE BUSTING
 -------------
-The styles.css and script.js links in index.html end with ?v=20261204.
-When you change either file, bump that number (for example ?v=20261205) so
-browsers do not keep using the previous cached copy.
+The styles.css, script.js and game.js links in index.html end with ?v=...
+When you change one of those files, bump the matching number (for example
+?v=20261209) so browsers do not keep using the previous cached copy.
+Current: styles.css?v=20261208, script.js?v=20261204, game.js?v=20261208.

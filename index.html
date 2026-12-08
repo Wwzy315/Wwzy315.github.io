@@ -7,9 +7,10 @@
   <title>Welt Wang — Player, Creator, Dreamer</title>
   <meta name="description" content="Welt Wang — Grade 9 student in Beijing. Games, ideas and small digital worlds. About, projects, play (Valorant, PUBG, Apex) and contact.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261204">
+  <link rel="stylesheet" href="styles.css?v=20261208">
   <script>document.documentElement.classList.add('js');</script>
   <script src="script.js?v=20261204" defer></script>
+  <script src="game.js?v=20261208" defer></script>
 </head>
 <body id="top">
 
@@ -168,6 +169,27 @@
           <p class="play-note">Add me, tell me which game you want to play, and I'll queue with you. No rank required — just bring good vibes.</p>
         </aside>
       </div>
+
+      <div class="arcade-strip reveal" style="--d:.18s">
+        <span class="arcade-icon" aria-hidden="true">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" focusable="false">
+            <rect x="7" y="1" width="2" height="3" fill="#eaf7ff"/>
+            <rect x="5" y="4" width="6" height="3" fill="#66c7ff"/>
+            <rect x="3" y="7" width="10" height="3" fill="#eaf7ff"/>
+            <rect x="1" y="10" width="4" height="2" fill="#8b7bff"/>
+            <rect x="11" y="10" width="4" height="2" fill="#8b7bff"/>
+            <rect x="7" y="10" width="2" height="4" fill="#47d1ff"/>
+            <rect x="7" y="14" width="2" height="1" fill="#ffb14a"/>
+          </svg>
+        </span>
+        <div class="arcade-text">
+          <span class="arcade-kicker">ARCADE / 01</span>
+          <p>Dodge, shoot, survive. One hit and it's over.</p>
+        </div>
+        <button class="arcade-launch" type="button" data-game-open aria-haspopup="dialog">
+          START GAME <span aria-hidden="true">▶</span>
+        </button>
+      </div>
     </section>
 
     <!-- ======================= CONTACT ======================= -->
@@ -198,5 +220,41 @@
     </section>
 
   </main>
+
+  <!-- ======================= ARCADE MODAL ======================= -->
+  <div class="game-modal" id="game-modal" hidden>
+    <div class="game-backdrop" data-game-close></div>
+    <div class="game-window" role="dialog" aria-modal="true" aria-label="Arcade mini game" tabindex="-1">
+      <header class="game-hud">
+        <div class="game-score"><span>SCORE</span><strong id="game-score">000</strong></div>
+        <span class="game-status" id="game-status">FIRE LOCKED</span>
+        <button class="game-x" type="button" data-game-close aria-label="Close game">×</button>
+      </header>
+
+      <div class="game-screen" id="game-screen">
+        <canvas id="game-canvas" width="160" height="256" aria-label="Arcade game. Move the mouse or drag to steer; the ship fires automatically."></canvas>
+        <div class="game-scanlines" aria-hidden="true"></div>
+
+        <div class="game-ready" id="game-ready">
+          <span>READY</span>
+          <small>MOVE TO STEER</small>
+        </div>
+
+        <div class="game-over" id="game-over" hidden>
+          <p class="game-over-title">GAME OVER</p>
+          <p class="game-over-score">SCORE<strong id="game-final-score">000</strong></p>
+          <div class="game-over-actions">
+            <button class="game-btn game-btn--light" type="button" data-game-retry>PLAY AGAIN</button>
+            <button class="game-btn" type="button" data-game-back>BACK</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="game-foot">
+        <span>MOVE · MOUSE / TOUCH</span>
+        <span>AUTO FIRE</span>
+      </footer>
+    </div>
+  </div>
 </body>
 </html>
