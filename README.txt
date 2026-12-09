@@ -51,7 +51,7 @@ Controls and rules:
   hitting an enemy or its bullet ends the run.
 - Before 15 points enemies do not shoot. At 15 points the HUD changes to
   "ENEMY FIRE ONLINE" and enemies start firing.
-- As the score grows, enemies fall faster, spawn more often and sometimes
+- As the score grows, enemies fall faster, spawn more often, fire more often and sometimes
   arrive in pairs (after 35 points).
 - On game over, PLAY AGAIN resets the score and starts a new run; BACK closes
   the arcade and returns to the page.
@@ -98,4 +98,4 @@ CACHE BUSTING
 The styles.css, script.js and game.js links in index.html end with ?v=...
 When you change one of those files, bump the matching number (for example
 ?v=20261209) so browsers do not keep using the previous cached copy.
-Current: styles.css?v=20261208, script.js?v=20261204, game.js?v=20261208.
+Current: styles.css?v=20261208, script.js?v=20261204, game.js?v=20261209.

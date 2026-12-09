@@ -251,13 +251,15 @@
   function updateEnemyFire(dt) {
     if (game.score >= ENEMY_FIRE_SCORE) {
       const bulletSpeed = Math.min(225, 108 + game.score * 1.4);
+      const pressure = Math.max(0, game.score - ENEMY_FIRE_SCORE);
+      const fireInterval = Math.max(0.38, 1.8 - pressure * 0.026);
 
       for (const enemy of game.enemies) {
         if (enemy.y < 0 || enemy.y > H - 24) continue;
         enemy.shoot -= dt;
 
         if (enemy.shoot <= 0 && game.enemyBullets.length < MAX_ENEMY_BULLETS) {
-          enemy.shoot = rand(1.05, 2.0);
+          enemy.shoot = fireInterval * rand(0.8, 1.2);
           game.enemyBullets.push({
             x: enemy.x + enemy.w / 2 - 1,
             y: enemy.y + enemy.h,
