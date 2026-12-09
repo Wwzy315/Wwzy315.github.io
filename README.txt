@@ -32,11 +32,12 @@ The sticky header highlights the section you are reading.
 PLAY / HOW CAN I HELP YOU
 -------------------------
 A section before Contact for people who want to get in touch or play together.
-It lists VALORANT, PUBG and APEX LEGENDS; each INVITE link opens a QQ chat with
-the number 3852961625. The COPY button copies that QQ number to the clipboard
-(with a manual-selection fallback). The section also links to the Contact block.
+It lists VALORANT, PUBG and APEX LEGENDS; each WEBSITE link opens that game's
+official site in a new tab. The QQ number stays available in the COPY button
+and in the Contact section.
 Edit the game list in index.html (the .game-list) if you want to add or remove
-games, and update the QQ number in the INVITE links and the COPY button.
+games, and update the QQ number in the COPY button. The WEBSITE links point to
+playvalorant.com, pubg.com and ea.com/games/apex-legends.
 
 ARCADE / 01
 -----------
